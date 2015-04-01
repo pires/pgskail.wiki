@@ -15,11 +15,11 @@ When a `primary` node fails, one can no longer write to PostgreSQL and while one
 **TODO**
 Shamelessly steal [this](https://github.com/compose/governor/blob/master/postgres-ha.pdf).
 
-# Detect `primary` failure
-# Healthiest - the more up-to-date - `standby` runs for `primary`
-# When a new `primary` gets elected, all replicas should follow it
-# Spawn a new `standby` to replace new `primary`
-# If the old `primary` returns, [STONITH](http://en.wikipedia.org/wiki/STONITH) because it may have writes that weren't propagated to the cluster
-# TODO..
+* Detect `primary` failure
+* Healthiest - the more up-to-date - `standby` runs for `primary`
+* When a new `primary` gets elected, all replicas should follow it
+* Spawn a new `standby` to replace new `primary`
+* If the old `primary` returns, [STONITH](http://en.wikipedia.org/wiki/STONITH) because it may have writes that weren't propagated to the cluster
+* TODO..
 
 [`<< Home`](https://github.com/pires/pgskail/wiki)
