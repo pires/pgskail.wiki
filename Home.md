@@ -7,7 +7,7 @@ PostgreSQL high-availability made easy.
 
 * [Failover](../Failover) - in case of failure, perform leader election and redirect living replicas to point to new leader
 * Horizontal scaling - add/remove replicas when needed
-* Monitoring - constantly gather and store metrics that will tell us how our cluster is doing in real-time, while at the same time allow to determine if we need/can scale up/down
+* [Monitoring](../Monitoring) - constantly gather and store metrics that will tell us how our cluster is doing in real-time, while at the same time allow to determine if we need/can scale up/down
 
 ## Disclaimer
 
